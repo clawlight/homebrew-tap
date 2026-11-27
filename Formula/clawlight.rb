@@ -1,15 +1,15 @@
 class Clawlight < Formula
   desc "TUI dashboard and macOS menu bar indicator for Claude Code, opencode, Codex, and Copilot sessions"
   homepage "https://github.com/clawlight/clawlight-cli"
-  version "0.13.1"
+  version "0.13.2"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/clawlight/clawlight-cli/releases/download/v0.13.1/clawlight-v0.13.1-aarch64-apple-darwin.tar.gz"
-    sha256 "07fe3a6a87590a1a8f0d5ecc4251f435eb490c8ce5730f897d2b2c8919452b5f"
+    url "https://github.com/clawlight/clawlight-cli/releases/download/v0.13.2/clawlight-v0.13.2-aarch64-apple-darwin.tar.gz"
+    sha256 "5a958f84c9a419bdb8344c526645270721b9638ac448a85f77c486f95fdf8b22"
   else
-    url "https://github.com/clawlight/clawlight-cli/releases/download/v0.13.1/clawlight-v0.13.1-x86_64-apple-darwin.tar.gz"
-    sha256 "df3bf6aaab0eeb36b6c401c61109f591224cb15101d2c32fdde43e9c22aeef00"
+    url "https://github.com/clawlight/clawlight-cli/releases/download/v0.13.2/clawlight-v0.13.2-x86_64-apple-darwin.tar.gz"
+    sha256 "ac6c00c241bd0682f0bbce56de3770f3cf9fb561b2123256d17aa2fb87493016"
   end
 
   def install
